@@ -74,7 +74,7 @@ function convertir_Valores() {
                         style: "currency",
                         currency: "GBP",
                         minimumFractionDigits: 4
-                    }).format(inputCurrency / real_libra)
+                    }).format(inputCurrency * real_libra)
                     break;
                 default:
                     currencyValueConverted.innerHTML = new Intl.NumberFormat("en-US", {
